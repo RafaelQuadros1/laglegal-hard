@@ -1,0 +1,21 @@
+{
+  "gives": {
+    "id": "minecraft:diamond_hoe"
+  },
+  "max_uses": 3,
+  "reputation_discount": 0.2,
+  "wants": {
+    "count": 4,
+    "id": "minecraft:emerald"
+  },
+  "xp": 10,
+  "given_item_modifier": [
+    {
+      "type": "minecraft:discard",
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.75
+      }
+    }
+  ]
+}
